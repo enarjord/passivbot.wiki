@@ -57,7 +57,7 @@ When creating your API keys, note that you are only allowed to see your secret k
 
 **Backtesting Configurations**  
 
-Next, you need to specify your settings. Generally, manually setting some variables can lead to the bot going awry over time, so exercise caution when using untested configurations. If you haven't installed the dependencies for the project yet, we will do that now. Open up a command line / terminal and run the following:
+Next, you need to specify your settings. Generally, manually setting some variables can lead to the bot going awry over time, so exercise caution when using untested configurations. PassivBot Futures requires Python 3.8+ to function. Assuming you have updated python install the dependencies. If you haven't installed the dependencies for the project yet, we will do that now. Open up a command line / terminal and run the following:
 
     python3 -m pip install matplotlib pandas websockets ccxt
 
