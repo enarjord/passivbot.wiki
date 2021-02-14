@@ -25,6 +25,8 @@ EOS (EOS): nbt4rhnhpjan
 
 Stellar Lumens (XLM):GDSTC6KQR6BCTA7BH45B3MTSY52EVZ4UZTPZEBAZHJMJHTUQQ5SM57S7
 
+USDT TRC20 (Binance): TJr3KYY8Bz7wRU7QLwoYQHk88LcaBJqQN5
+
 ByBit.com Referral Link: https://www.bybit.com/invite?ref=PQEGz
 
 Binance.com Referral Link: https://www.binance.cc/en/register?ref=TII4B07C
@@ -33,13 +35,13 @@ Binance.com Referral Link: https://www.binance.cc/en/register?ref=TII4B07C
 
 **Pages**  
 
-Home - *What is this?* / *Donate!* / *Pages* / *Community*
+Home - *What is this?* / *Donate!* / *Pages* / *Community*  
 FAQ - *Frequently Asked Questions*  
 Overview - *Basic PassivBot walkthrough / PassivBot 101*  
 
-Setup - *Step-by-step setup guide to getting started with PassivBot*  
-Backtesting - *Utilizing the backtester to find PassivBot configurations*  
-Usage - *Utilizing PassivBot on a live account (Binance Example)*
+(Coming Soon)  
+Configuration - *Details on the configuration files*  
+AWS EC2 - *Setting up PassivBot on an EC2 instance*
 
 ***
 
