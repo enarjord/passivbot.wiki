@@ -27,6 +27,9 @@ A: Many users choose to offload the program to a VPS such as Amazon EC2, Digital
 Q: Can I "set it and forget it"?  
 A: Yes, but it's not advisable. Checking the bot's progress regularly and taking profits from the account has proven the best strategy to maximize long term returns. Occasionally a bot might experience errors or a dropped connection. While it is setup to re-start automatically, extenuating circumstances can prevent this from happening.
 
+Q: I can't backtest; Where can I find good pre-made configurations?
+A: A small repository of community tested configurations are available with their backtest results at https://github.com/JohnKearney1/PassivBot-Configurations.
+
 Q: I want to help with development, but don't know where to start.
 A: We have an informal todo list on the "To-do" page. These ideas range from complex to extremely complex, so make sure you've used and understand the bot before contributing!
 
