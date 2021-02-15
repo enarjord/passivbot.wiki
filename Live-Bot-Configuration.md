@@ -89,4 +89,41 @@ Percentage distance between position price and next reentry price.
 
 When there's a position, the bot makes up to n_close_orders reduce-only orders whose prices are evenly distributed between min and max markup, and whose quantities are `max(minimum_close_qty, pos_size // n_close_orders)`.
 
-**More details to come...**
+**indicator_settings: do_long**
+
+If true, allows long positions
+
+**indicator_settings: do_shrt**
+
+If true, allows short positions
+
+**indicator_settings: funding_fee_collect_mode**
+
+In perpetual futures trading at 8 hour intervals one side pays "rent" to the other side, called "funding fee".
+
+If funding fee is positive, longs pay shorts.
+
+If funding fee is negative, shorts pay longs.
+
+If `funding_fee_collect_mode` is true, bot will enter long only if predicted funding fee is < 0.0, and short only if predicted funding fee is > 0.0
+
+
+**indicator_settings: ohlcv_rsi**
+
+Ignore, not enabled
+
+
+**indicator_settings: tick_ema: span**
+
+Passivbot does not use indicators, except for one exponential moving average of raw trades for a little smoothing of initial entries to prevent entering long at the top of high peaks and entering short at the bottom of low drops.
+
+Calculation of exponential moving average is as follows:
+
+```
+alpha = 2 / (span + 1)
+ema = previous_ema * (1 - alpha) + tick * alpha
+```
+
+... where `tick` is price of executed trade whose price was different from previous executed trade.
+
+If there is no position, it will attempt to enter long if last_price < ema, and short if last_price > ema.
