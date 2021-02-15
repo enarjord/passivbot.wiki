@@ -38,10 +38,11 @@ Binance.com Referral Link: https://www.binance.cc/en/register?ref=TII4B07C
 Home - *What is this?* / *Donate!* / *Pages* / *Community*  
 FAQ - *Frequently Asked Questions*  
 Overview - *Basic PassivBot walkthrough / PassivBot 101*  
+Configuration - *Details on the backtesting configuration variables*  
 
 (Coming Soon)  
-Configuration - *Details on the configuration files*  
 AWS EC2 - *Setting up PassivBot on an EC2 instance*
+
 
 ***
 
