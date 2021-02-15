@@ -39,8 +39,9 @@ Home - *What is this?* / *Donate!* / *Pages* / *Community*
 FAQ - *Frequently Asked Questions*  
 Versions - *Versioning syntax* / *What version do I use?*  
 Overview - *Basic Passivbot_futures walkthrough / PassivBot 101*  
-Configuration - *Details on the backtesting configuration variables*  
-To-Do -  *Suggested development ideas for the community*
+Backtesting Configuration - *Details on the backtesting configuration variables*  
+Live Bot Configuration - *Details on the live_settings configuration variables*  
+To Do -  *Suggested development ideas for the community*
 
 (Coming Soon)  
 AWS EC2 - *Setting up PassivBot on an EC2 instance*
