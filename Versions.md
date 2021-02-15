@@ -16,7 +16,7 @@ Versions have three ID numbers [MAJOR].[MINOR].[PATCH] that increment depending 
 
 **What Version Should I Use?**
 
-The latest versions may have unknown bugs, however we still recommend updating to the latest major releases regularly. If you want to use an older configuration file, just make sure it is within the same major version. For example, PassivBot v0.0.2 configurations will be compatible with v0.1.0 configurations, but *incompatible* with v1.1.0. Additionally, the command used to run the bot may change between major versions, so check the readme for more information.
+The latest versions may have unknown bugs, however we still recommend updating to the latest major releases regularly. If you want to use an older configuration file, just make sure it is within the same major version. For example, PassivBot v1.0.0 configurations will be compatible with v1.1.0 configurations, but *incompatible* with v2.0.0. Additionally, the command used to run the bot may change between major versions, so check the readme for more information.
 
 As the bot can change drastically between major updates, best form is to run new backtesting for every major version to prevent old configuration conflicts. While it may be possible to amputate old configuration data into a new version, it is not recommend.
 
@@ -26,5 +26,5 @@ The community exists to help troubleshoot, share results, and develop. If you us
 
 **Versions**  
 
-v0.0.1 - Refers to versions prior to v0.0.2 (Not Versioned)  
-v0.0.2 - Commit #602 Snapshot (Initial Version)
+v0.0.0 - Refers to versions prior to v1.0.0 (Not Versioned)  
+v1.0.0 - Commit #602 Snapshot (Initial Version)
