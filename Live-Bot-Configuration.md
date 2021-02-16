@@ -49,7 +49,7 @@ Setting 'ddown_factor' to 1.0 makes the bot double its position size each reentr
 
 **min_close_qty_multiplier**
 
-Quantity of closing orders may be lower than `minimum_close_qty`.
+Quantity of closing orders may be lower than `minimum_entry_qty`.
 
 `minimum_close_qty = minimum_entry_qty * min_close_qty_multiplier`
 
