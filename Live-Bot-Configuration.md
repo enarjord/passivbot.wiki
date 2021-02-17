@@ -115,6 +115,8 @@ Ignore, not enabled
 
 **indicator_settings: tick_ema: span**
 
+**indicator_settings: tick_ema: spread**
+
 Passivbot does not use indicators, except for one exponential moving average of raw trades for a little smoothing of initial entries to prevent entering long at the top of high peaks and entering short at the bottom of low drops.
 
 Calculation of exponential moving average is as follows:
@@ -126,4 +128,8 @@ ema = previous_ema * (1 - alpha) + tick * alpha
 
 ... where `tick` is price of executed trade whose price was different from previous executed trade.
 
-If there is no position, it will attempt to enter long if last_price < ema, and short if last_price > ema.
+If there is no position,
+
+`bid_price = min(highest_bid, ema * (1 - spread))`
+
+`bid_price = max(lowest_ask, ema * (1 + spread))`
