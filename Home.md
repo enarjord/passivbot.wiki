@@ -1,7 +1,6 @@
 **Welcome to the PassivBot Futures Wiki!**
 
-This project is developed and maintained by @Enarjord.  
-The wiki is maintained by @Enarjord and @JohnKearney1.  
+This project is developed and maintained by @Enarjord.
 
 ***
 

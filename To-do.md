@@ -8,7 +8,7 @@ This page briefly explains unrealized improvement suggestions for Passivbot_futu
 > Currently, the backtester is only capable of running on the CPU, and uses exorbitant amounts of RAM. This has prevented more extensive testing over longer timeframes, as most machines max out their resources on high volume backtests. Remedying this problem would allow the backtester to operate faster, more efficiently, and produce more results. The current suggestion is to utilize GPU power to solve this problem.  
 
 2. Implementing more indicators
-> This addition is of debatable value, as many indicators can have an adverse effect on grid trading. Still, more testing is required to definitively articulate which indicators are useful to the bot.
+> This addition is of debatable value, as many indicators can have an adverse effect on grid trading. Still, more testing is required to definitively articulate which indicators are useful to the bot. 
 
 3. pip3 Packaging
 > Integrating Passivbot_futures with a setup.py to allow for complete command line operation, updating, and setup. This will require the development of a CLI.  
