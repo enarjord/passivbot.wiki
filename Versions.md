@@ -27,6 +27,6 @@ The community exists to help troubleshoot, share results, and develop. If you us
 **Versions**  
 
 v0.0.0 - Refers to versions prior to v1.0.0 (Not Versioned)  
-v1.0.0 - Commit #602 Snapshot (Initial Version)
-v1.3.4 - Commit #649 Snapshot
-v2.0.0 - Commit #693 Snapshot
+v1.0.0 - Commit #602 Snapshot (Initial Version)  
+v1.3.4 - Commit #649 Snapshot  
+v2.0.0 - Commit #693 Snapshot  
