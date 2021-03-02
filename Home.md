@@ -42,9 +42,6 @@ Backtesting Configuration - *Details on the backtesting configuration variables*
 Live Bot Configuration - *Details on the live_settings configuration variables*  
 To Do -  *Suggested development ideas for the community*
 
-(Coming Soon)  
-AWS EC2 - *Setting up PassivBot on an EC2 instance*
-
 
 ***
 
