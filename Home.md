@@ -55,3 +55,7 @@ Telegram: https://t.me/passivbot_futures
 **Note**
 
 These pages are always being worked on. If you can't find an answer to your question, have something you think is worth adding to the wiki, or want to request functionality or guidance, consult the Telegram.
+
+**Changelog**
+
+03/03/2021 - Updated Home.md, FAQ.md, Overview.MD, To-Do.md and Backtesting-Configuration.md for v2.0.0+

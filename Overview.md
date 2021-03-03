@@ -1,6 +1,6 @@
 **PassivBot 101**  
 
-2021 has yielded an accelerated interest in cryptocurrency as new price discovery coincides with gross inflation and the beginnings of a bull cycle. With that interest comes swaths of new traders, exposing themselves to complex derivatives like coin margined contracts, quarterly, and perpetual futures contracts, and options. PassivBot is an algorithmic open source grid trading utility designed to trade “chop” or indecision in leveraged perpetual futures positions. Leveraged futures contracts are a risk intense derivative and should be approached with extreme caution, especially as the bot is just entering live testing. This article serves as a “plain English” overview of the bot and how it’s configurations work.  
+The new cryptocurrency bull market has yielded an accelerated interest in cryptocurrency as new price discovery coincides with gross inflation and the beginnings of a bull cycle. With that interest comes swaths of new traders, exposing themselves to complex derivatives like coin margined contracts, quarterly, and perpetual futures contracts, and options. PassivBot is an algorithmic open source grid trading utility designed to trade “chop” or indecision in leveraged perpetual futures positions. Leveraged futures contracts are a risk intense derivative and should be approached with extreme caution, especially as the bot is just entering live testing. This article serves as a “plain English” overview of the bot and how it’s configurations work.  
 
 ***
 
