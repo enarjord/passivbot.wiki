@@ -6,6 +6,9 @@ A: No. While knowing how to code may be  useful in understanding how the bot wor
 Q: Can I edit the code?  
 A: Yes! PassivBot is open source for anybody to use, redistribute, or modify without exception or restriction. If you accomplish something, let us know! Or don't! It's up to you.
 
+Q: My API keys aren't working!
+A: Make sure you've setup your account correctly with the exchange, and opened your futures account prior to generating your API Keys. Some users have reported that API keys generated prior to successfully opening the "futures" portion of their account are rendered useless due to account protection protocols enforced by your exchange.  
+
 Q: How much should I invest with the bot?  
 A: Never more than you are willing to lose. While backtests may show good results, and many have achieved high ROI using PassivBot, liquidations or soft stops do happen and are unpredictable. You alone are responsible for how you utilize the bot.
 
@@ -25,7 +28,7 @@ Q: What if I can't leave the bot running on my computer all the time?
 A: Many users choose to offload the program to a VPS such as Amazon EC2, Digital Ocean, or Vultr for 24/7 access. Generally, this beats out running the bot from your local machine as there is a lower possibility of downtime or dropped connections. Additionally, this allows specification of server region providing for a lower latency connection to your exchange. Theoretically, this results in a better preforming bot. A walkthrough of setting up PassivBot in an AWS EC2 Instance will eventually be published to the Wiki, if you have questions in the meantime, join the Telegram and/or Discord and someone will help you!
 
 Q: Can I "set it and forget it"?  
-A: Yes, but it's not advisable. Checking the bot's progress regularly and taking profits from the account has proven the best strategy to maximize long term returns. Occasionally a bot might experience errors or a dropped connection. While it is setup to re-start automatically, extenuating circumstances can prevent this from happening. 
+A: Yes, but it's not advisable. Checking the bot's progress regularly and taking profits from the account has proven the best strategy to maximize long term returns. Occasionally a bot might experience errors or a dropped connection. While it is setup to re-start automatically, extenuating circumstances can prevent this from happening.
 
 Q: I can't (or don't want to) backtest; Where can I find good pre-made configurations?
 A: A small repository of community tested configurations are available with their backtest results at https://github.com/JohnKearney1/PassivBot-Configurations. Do note these configurations may or may not have been tested live, so use them at your own risk.
