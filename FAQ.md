@@ -6,7 +6,7 @@ A: No. While knowing how to code may be  useful in understanding how the bot wor
 Q: Can I edit the code?  
 A: Yes! PassivBot is open source for anybody to use, redistribute, or modify without exception or restriction. If you accomplish something, let us know! Or don't! It's up to you.
 
-Q: My API keys aren't working!
+Q: My API keys aren't working!  
 A: Make sure you've setup your account correctly with the exchange, and opened your futures account prior to generating your API Keys. Some users have reported that API keys generated prior to successfully opening the "futures" portion of their account are rendered useless due to account protection protocols enforced by your exchange.  
 
 Q: How much should I invest with the bot?  
