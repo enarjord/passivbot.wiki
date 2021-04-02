@@ -4,13 +4,13 @@ PassivBot is an open source grid trading utility designed to trade “chop” or
 
 ### Index
 
-[-> Grid Trading](#grid-trading)  
-[-> Preferential Grid Trading](#preferential-grid-trading)  
-[-> PassivBot Implementation](#passivbot-implementation)  
-[-> Configuration & API Keys](#configuration--api-keys)  
-[-> Backtesting Configurations](#backtesting-configurations)  
-[-> Analyzing Results: Jupyter-Lab](#analyzing-results-jupyter-lab)  
-[-> Live Usage](#live-usage)  
+[`-> Grid Trading`](#grid-trading)  
+[`-> Preferential Grid Trading`](#preferential-grid-trading)  
+[`-> PassivBot Implementation`](#passivbot-implementation)  
+[`-> Configuration & API Keys`](#configuration--api-keys)  
+[`-> Backtesting Configurations`](#backtesting-configurations)  
+[`-> Analyzing Results: Jupyter-Lab`](#analyzing-results-jupyter-lab)  
+[`-> Live Usage`](#live-usage)  
 
 ***
 
