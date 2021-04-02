@@ -49,7 +49,7 @@ When creating your API keys, note that you are only allowed to see your secret k
 
 ![Binance API](img/BinanceAPI.png)
 
-![ByBit API](img/ByBitAPI.png)
+![ByBit API](img/BybitAPI.png)
 
 
 ## Backtesting Configurations   
