@@ -1,18 +1,33 @@
-**Welcome to the PassivBot Futures Wiki!**
+# PassivBot Futures Documentation
 
-This project is developed and maintained by @Enarjord.
+This project is developed and maintained by [@Enarjord](https://github.com/enarjord).
 
-***
 
-**What is this?**
+## Abstract  
 
-Passivbot_futures is a relatively new Python3 script that automatically trades leveraged futures contracts for different cryptocurrencies. Currently, PassivBot is integrated with Binance USD-T Perpetual Futures and ByBit Inverse Perpetual Futures, with the capability for more exchanges to be added if you are python-savvy. PassivBot is entirely open source and may be modified, copied and redistributed in any manner desired.
+Passivbot_futures is a Python 3 script that automatically trades leveraged futures contracts for different cryptocurrencies. Currently, PassivBot is integrated with [Binance.com](https://www.binance.com/) and [Bybit.com](https://www.bybit.com/). PassivBot is entirely open source and may be modified, copied and redistributed in any manner desired.
 
-This Wiki provides a beginners overview, configuration and usage details, and over time may grow to include specifications about additional expansion, general troubleshooting, and more. Look below for direction on where to start.
+The docs provide an overview, details on configuration and usage, and information about versioning, contributing, frequently asked questions and more.
 
-***
+## Pages  
 
-**Donate**
+`Home` - *Abstract* | *Pages*  | *Community* | *Donate*  
+`Overview` - *Basic PassivBot Futures Overview*  
+`Versions` - *Versioning Syntax and Which Version to Use*   
+`FAQ` - *Frequently Asked Questions*  
+
+
+**Version Specific Documentation**  
+`v2` - *Version 2 Documentation*  
+`v3` - *Version 3 Documentation*  
+
+## Community  
+
+Need help? Want to get involved? PassivBot has Discord & Telegram servers for users to ask questions, share configurations, analyze behavior, and troubleshoot errors. If you can't find an answer to your question in the docs, join our community!
+
+[`Discord`](https://discord.gg/QAF2H2UmzZ) | [`Telegram`](https://t.me/passivbot_futures)
+
+## Donate
 
 If you use or enjoy Erik's work, please consider *donating!* The GitHub is BAT enabled, and you may auto-contribute using the Brave Browser or use one of the addresses below.
 
@@ -26,36 +41,4 @@ Stellar Lumens (XLM):GDSTC6KQR6BCTA7BH45B3MTSY52EVZ4UZTPZEBAZHJMJHTUQQ5SM57S7
 
 USDT TRC20 (Binance): TJr3KYY8Bz7wRU7QLwoYQHk88LcaBJqQN5
 
-ByBit.com Referral Link: https://www.bybit.com/invite?ref=PQEGz
-
-Binance.com Referral Link: https://www.binance.cc/en/register?ref=TII4B07C
-
-***
-
-**Pages**  
-
-Home - *What is this?* / *Donate!* / *Pages* / *Community*  
-FAQ - *Frequently Asked Questions*  
-Versions - *Versioning syntax* / *What version do I use?*  
-Overview - *Basic Passivbot_futures walkthrough / PassivBot 101*  
-Backtesting Configuration - *Details on the backtesting configuration variables*  
-Live Bot Configuration - *Details on the live_settings configuration variables*  
-To Do -  *Suggested development ideas for the community*
-
-
-***
-
-**Community**  
-
-Need help? Want to get involved? PassivBot has Discord & Telegram servers for users to ask questions, share configurations, analyze behavior, and troubleshoot errors. As the Wiki is under development, this might be the fastest way to answer questions or get involved.
-
-Discord: https://discord.gg/QAF2H2UmzZ  
-Telegram: https://t.me/passivbot_futures
-
-**Note**
-
-These pages are always being worked on. If you can't find an answer to your question, have something you think is worth adding to the wiki, or want to request functionality or guidance, consult the Telegram.
-
-**Changelog**
-
-03/03/2021 - Updated Home.md, FAQ.md, Overview.MD, To-Do.md and Backtesting-Configuration.md for v2.0.0+
+[`ByBit.com Referral`](https://www.bybit.com/invite?ref=PQEGz) | [`Binance.com Referral`](https://www.binance.cc/en/register?ref=TII4B07C)
