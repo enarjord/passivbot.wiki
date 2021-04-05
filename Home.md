@@ -1,6 +1,5 @@
 # PassivBot Futures Documentation
 
-This project is developed and maintained by [@Enarjord](#donate).
 
 ### Index
 
