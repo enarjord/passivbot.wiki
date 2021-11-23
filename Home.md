@@ -1,5 +1,6 @@
 # PassivBot Futures Documentation
 
+**NOTICE:** This wiki is outdated. The current version is v5.1.0. The wiki will be updated and re-organized soon. For support, visit us on Discord! :)
 
 ### Index
 
