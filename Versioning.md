@@ -25,13 +25,3 @@ As the bot can change drastically between major updates, best form is to run new
 **If I use an older version, will I be supported?**  
 
 The community exists to help troubleshoot, share results, and develop. If you use an older major version, new configurations and features may not be released for your version specifically, although it may continue to be used within the community. After MAJOR updates, the previous version will not be explicitly supported, except for in special cases. In the future, PassivBot *may* include an option to update via command line, although at this time no such feature exists.
-
-**Versions**  
-
-v0.0.0 - Refers to versions prior to v1.0.0 (Not Versioned)  
-v1.0.0 - Commit #602 Snapshot (Initial Version)  
-v1.3.4 - Commit #649 Snapshot  
-v2.0.0 - Commit #693 Snapshot  
-v2.1.0 - Commit #734 Snapshot  
-v2.2.0 - Upcoming (Final v2 Release)  
-v3.X.X - Upcoming
