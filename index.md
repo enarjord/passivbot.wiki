@@ -1,6 +1,6 @@
 # Welcome to Passivbot!
 
-![Passivbot](img/logo_pbot_dark.png)
+![Passivbot](images/logo_pbot_dark.png)
 
 <a class="github-button" href="https://github.com/enarjord/passivbot" data-icon="octicon-star" data-size="large" aria-label="Star enarjord/passivbot on GitHub">Star</a>
 <a class="github-button" href="https://github.com/enarjord/passivbot/fork" data-icon="octicon-repo-forked" data-size="large" aria-label="Fork enarjord/passivbot on GitHub">Fork</a>
@@ -11,7 +11,7 @@
     YOU ALONE ARE RESPONSIBLE FOR HOW THE BOT BEHAVES, AND FOR ANY LOSSES THAT MAY BE A RESULT OF USING THE BOT!
 
     If you don't understand how the bot works, you should not use it. You are always welcome to ask for help or get more
-    information on how it works exactly if the documentation does not provide enough information.
+    information on how it works exactly if the documentation does not provide enough information. 
 
 ## Overview
 
@@ -24,13 +24,13 @@ It provides support for automatically optimize configurations, backtest using hi
 
 ## Supported exchanges
 
-Currently the exchanges **Binance Futures**, **Binance Spot**, **Binance US**, and **Bybit Futures** are implemented and supported.  
+Currently the exchanges **Binance Futures**, **Binance Spot**, **Binance US**, **Bitget USDT and Coin margined Futures**, and **Bybit Futures** are implemented and supported.  
 The bot does not use [ccxt](https://github.com/ccxt/ccxt), so other exchanges cannot be used.
 
-Not all functionality is supported on both exchanges, depending on the APIs that exchanges expose and development efforts.
+Not all functionality is supported on all exchanges, depending on the APIs that exchanges expose and development efforts.
 
 !!! Info
-    If you would like to have support added for an exchange not supported yet,
+    If you would like to have support added for an exchange not supported yet, 
     you can always get in touch to see what the options are.
 
 ## Software Requirements
@@ -38,8 +38,8 @@ Not all functionality is supported on both exchanges, depending on the APIs that
 The following requirements are applicable for installing Passivbot:
 
 - Git 2.17 or above
-- Python 3.8.x (newer versions aren't supported yet)
-- Supported OS:
+- Python 3.8.x and higher
+- Supported OS: 
     - Mac
     - Linux
     - Windows
@@ -72,5 +72,5 @@ us at [this Discord server](https://discord.gg/QAF2H2UmzZ) or at [this Telegram 
 
 ## License
 
-Passivbot is released freely without conditions. Anybody may copy, distribute, modify, use or misuse for commercial, non-commercial,
+Passivbot is released freely without conditions. Anybody may copy, distribute, modify, use or misuse for commercial, non-commercial, 
 educational or non-educational purposes, censor, claim as one's own or otherwise do whatever without permission from anybody.
